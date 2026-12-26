@@ -1,0 +1,23 @@
+{
+  "title": "Weather Box",
+  "hidden": false,
+  "order": 2,
+  "category": "IoT",
+  "year": "2026",
+  "featured": true,
+  "cover": "/uploads/weather.svg",
+  "summary": "A desk display for live temperature and humidity.",
+  "problem": "See the conditions in a room at a glance.",
+  "built": "A sensor sends readings to a small screen and draws the recent trend.",
+  "role": "Hardware and code",
+  "challenge": "Heat from the board changed the readings, so the sensor moved outside the case.",
+  "result": "It runs all day from a phone charger.",
+  "parts": [
+    "ESP32",
+    "Temperature sensor",
+    "OLED screen"
+  ],
+  "gallery": [],
+  "code": "",
+  "video": ""
+}

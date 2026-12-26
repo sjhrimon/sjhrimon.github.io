@@ -1,0 +1,59 @@
+{
+  "name": "RIMON",
+  "fullName": "Saiyad Jamil Hossain Rimon",
+  "role": "CSE student / Electronics / Code",
+  "tagline": "Things I built, and how they work.",
+  "intro": "I study computer science and engineering, build electronics, and write the code that runs them.",
+  "heroImage": "/uploads/hero.svg",
+  "aboutImage": "/uploads/about.svg",
+  "about": "I'm Saiyad Jamil Hossain Rimon, a BSc student in Computer Science and Engineering at Daffodil International University. I build electronics projects and write code, and this site is where I keep them.",
+  "now": "",
+  "email": "sjhrimon@gmail.com",
+  "github": "https://github.com/sjhrimon",
+  "linkedin": "https://www.linkedin.com/in/jamil-rimon/",
+  "cv": "",
+  "sampleNote": "Sample content. Your own work goes here.",
+  "skills": [
+    {
+      "group": "Electronics",
+      "items": [
+        "Circuit design",
+        "Soldering",
+        "Sensors"
+      ]
+    },
+    {
+      "group": "Programming",
+      "items": [
+        "Python",
+        "C / C++",
+        "Web"
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        "Arduino",
+        "KiCad",
+        "Git"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "year": "Now",
+      "title": "BSc in Computer Science and Engineering",
+      "detail": "Daffodil International University"
+    },
+    {
+      "year": "2025",
+      "title": "First competition or workshop",
+      "detail": "Sample entry"
+    },
+    {
+      "year": "2024",
+      "title": "School, college or first project",
+      "detail": "Sample entry"
+    }
+  ]
+}

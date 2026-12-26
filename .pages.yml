@@ -1,0 +1,106 @@
+# The editing forms at https://app.pagescms.org
+media:
+  - name: images
+    label: Photos
+    input: content/uploads
+    output: /uploads
+    extensions: [jpg, jpeg, png, webp, svg]
+    rename: safe
+    maxsize: 20MB
+  - name: documents
+    label: Documents
+    input: content/uploads
+    output: /uploads
+    extensions: [pdf, jpg, jpeg, png, webp, svg]
+    rename: safe
+    maxsize: 20MB
+
+content:
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/projects
+    format: json
+    filename: '{primary}.json'
+    view:
+      primary: title
+      fields: [title, category, year, featured]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: hidden, label: Hide from the website, type: boolean, default: false, description: 'The GitHub repository is public, so hidden entries can still be read there.' }
+      - { name: featured, label: Show on the home page, type: boolean, default: false, description: 'The first three appear in the big section.' }
+      - { name: order, label: Position, type: number, description: 'Optional. 1 comes first. Leave empty to sort by year.' }
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options: { values: [Electronics, IoT, Robotics, Code, Other] }
+      - { name: year, label: Year, type: string, pattern: '^\d{4}$' }
+      - { name: summary, label: One-line summary, type: string }
+      - { name: cover, label: Main photo, type: image, options: { media: images } }
+      - { name: problem, label: The problem, type: text }
+      - { name: built, label: What I built, type: text }
+      - { name: role, label: My role, type: string }
+      - { name: challenge, label: What went wrong, type: text }
+      - { name: result, label: The result, type: text }
+      - { name: parts, label: Parts and tools, type: string, list: true }
+      - { name: gallery, label: More photos, type: image, options: { media: images, multiple: { max: 20 } } }
+      - { name: code, label: Code link, type: string, pattern: '^https?://.+$' }
+      - { name: video, label: Video link, type: string, pattern: '^https?://.+$' }
+
+  - name: certificates
+    label: Certificates and achievements
+    type: collection
+    path: content/certificates
+    format: json
+    filename: '{primary}.json'
+    view:
+      primary: title
+      fields: [title, issuer, date]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: hidden, label: Hide from the website, type: boolean, default: false, description: 'The GitHub repository is public, so hidden entries can still be read there.' }
+      - { name: issuer, label: Given by, type: string }
+      - name: type
+        label: Type
+        type: select
+        options: { values: [Certificate, Achievement, Award, Workshop] }
+      - { name: date, label: Date, type: string, description: 'Write 2026 or 2026-03.' }
+      - { name: file, label: Photo or PDF, type: file, options: { media: documents }, description: 'Cover ID numbers, address and date of birth before uploading.' }
+      - { name: link, label: Verification link, type: string, pattern: '^https?://.+$' }
+
+  - name: profile
+    label: About me
+    type: file
+    path: content/profile.json
+    format: json
+    fields:
+      - { name: name, label: Name shown big, type: string, required: true }
+      - { name: fullName, label: Full name, type: string, description: 'Shown in the browser tab and search results.' }
+      - { name: role, label: Role, type: string }
+      - { name: tagline, label: Tagline, type: string }
+      - { name: intro, label: Short intro, type: text }
+      - { name: heroImage, label: Main picture, type: image, options: { media: images } }
+      - { name: aboutImage, label: About picture, type: image, options: { media: images } }
+      - { name: about, label: About me, type: text }
+      - { name: now, label: Right now, type: string }
+      - { name: email, label: Public email, type: string }
+      - { name: github, label: GitHub link, type: string, pattern: '^https?://.+$' }
+      - { name: linkedin, label: LinkedIn link, type: string, pattern: '^https?://.+$' }
+      - { name: cv, label: CV (PDF), type: file, options: { media: documents, extensions: [pdf] } }
+      - { name: sampleNote, label: Sample note, type: string, description: 'Clear this once the sample entries are gone.' }
+      - name: skills
+        label: Skills
+        type: object
+        list: true
+        fields:
+          - { name: group, label: Group, type: string }
+          - { name: items, label: Skills, type: string, list: true }
+      - name: timeline
+        label: Timeline
+        type: object
+        list: true
+        fields:
+          - { name: year, label: Year, type: string }
+          - { name: title, label: Title, type: string }
+          - { name: detail, label: Detail, type: string }

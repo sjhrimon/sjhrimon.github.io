@@ -1,0 +1,25 @@
+{
+  "title": "Line Follower",
+  "hidden": false,
+  "order": 1,
+  "category": "Electronics",
+  "year": "2026",
+  "featured": true,
+  "cover": "/uploads/robot.svg",
+  "summary": "A small robot that reads a black line and steers itself around the track.",
+  "problem": "Follow a curved line at speed without losing it on sharp turns.",
+  "built": "Five infrared sensors feed a microcontroller, which adjusts the speed of two motors many times a second.",
+  "role": "Design, wiring and code",
+  "challenge": "The robot shook from side to side until the steering was tuned.",
+  "result": "It completes the practice track on its own.",
+  "parts": [
+    "Arduino Nano",
+    "5 IR sensors",
+    "Motor driver",
+    "2 DC motors",
+    "Li-ion battery"
+  ],
+  "gallery": [],
+  "code": "",
+  "video": ""
+}

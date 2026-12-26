@@ -1,0 +1,22 @@
+{
+  "title": "Study Tracker",
+  "hidden": false,
+  "order": 4,
+  "category": "Code",
+  "year": "2025",
+  "featured": false,
+  "cover": "/uploads/code.svg",
+  "summary": "A small app that charts study time by subject.",
+  "problem": "See where the week goes.",
+  "built": "A Python app that saves sessions and draws bars.",
+  "role": "Everything",
+  "challenge": "Making it quick enough to use every day.",
+  "result": "One tap starts a session.",
+  "parts": [
+    "Python",
+    "SQLite"
+  ],
+  "gallery": [],
+  "code": "",
+  "video": ""
+}

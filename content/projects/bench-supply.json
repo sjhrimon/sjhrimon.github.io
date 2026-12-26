@@ -1,0 +1,23 @@
+{
+  "title": "Bench Supply",
+  "hidden": false,
+  "order": 5,
+  "category": "Electronics",
+  "year": "2024",
+  "featured": false,
+  "cover": "/uploads/power.svg",
+  "summary": "A steady 5 V supply for testing circuits.",
+  "problem": "Stop using batteries for every test.",
+  "built": "A regulator board with input and output filtering.",
+  "role": "Board layout and soldering",
+  "challenge": "Heat, solved with a larger heatsink.",
+  "result": "Used for the other builds here.",
+  "parts": [
+    "Voltage regulator",
+    "Capacitors",
+    "Heatsink"
+  ],
+  "gallery": [],
+  "code": "",
+  "video": ""
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Smart Room",
+  "hidden": false,
+  "order": 3,
+  "category": "IoT",
+  "year": "2025",
+  "featured": true,
+  "cover": "/uploads/home.svg",
+  "summary": "Switch lights from a phone, with the wall switch still working.",
+  "problem": "Control a room remotely without losing manual control.",
+  "built": "A low-voltage model with relays and a small web page.",
+  "role": "Circuit, model and web page",
+  "challenge": "Keeping the page and the real switch in step.",
+  "result": "A working model with four lights.",
+  "parts": [
+    "ESP8266",
+    "4-channel relay",
+    "LEDs",
+    "Push buttons"
+  ],
+  "gallery": [],
+  "code": "",
+  "video": ""
+}

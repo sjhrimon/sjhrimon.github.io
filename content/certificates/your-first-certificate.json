@@ -1,0 +1,9 @@
+{
+  "title": "Your first certificate",
+  "hidden": false,
+  "issuer": "Issuer name",
+  "date": "2026",
+  "type": "Certificate",
+  "file": "/uploads/certificate.svg",
+  "link": ""
+}
